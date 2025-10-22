@@ -6,6 +6,8 @@ Point the KO_PATH to the folder where your books/epubs are, and it should automa
 Point the OBSID_PATH to where you want to store these .md files
 In case of any conflict with existing .md files, it will create a new copy
 To change the formatting of the output .md file, edit the to_markdown function
+
+modified the script from: https://github.com/piepdesign/KOReader-to-Obsidian 
 """
 
 
